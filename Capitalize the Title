@@ -1,0 +1,18 @@
+class Solution {
+    public String capitalizeTitle(String title) {
+        String[] arr=title.split(" ");
+        String result="";
+        for(String word:arr) {
+            word=word.toLowerCase();
+            if(word.length()<=2) {
+                result+=word;
+            }
+            else{
+                result+=Character.toUpperCase(word.charAt(0))+word.substring(1);
+            }
+            result+=" ";
+        }
+        return result.trim();
+        
+    }
+}
